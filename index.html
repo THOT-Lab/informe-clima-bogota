@@ -352,15 +352,16 @@
     <li><a href="#es-marco">1. Marco físico-climático</a></li>
     <li><a href="#es-climatologia">2. Climatología observada</a></li>
     <li><a href="#es-ciclo">3. Ciclo horario y convección</a></li>
-    <li><a href="#es-enso">4. Variabilidad interanual y ENSO</a></li>
-    <li><a href="#es-riesgos">5. Riesgos hidrometeorológicos</a></li>
-    <li><a href="#es-cc">6. Cambio climático</a></li>
-    <li><a href="#es-adquisicion">7. Adquisición técnica de datos</a></li>
-    <li><a href="#es-datos">8. Datos y modelos — síntesis</a></li>
-    <li><a href="#es-centro">9. Arquitectura del Centro</a></li>
-    <li><a href="#es-vacios">10. Vacíos e investigación</a></li>
-    <li><a href="#es-conclusion">11. Conclusión</a></li>
-    <li><a href="#es-fuentes">12. Fuentes y bibliografía</a></li>
+    <li><a href="#es-extremos">4. Lluvias intensas y extremos</a></li>
+    <li><a href="#es-enso">5. Variabilidad interanual y ENSO</a></li>
+    <li><a href="#es-riesgos">6. Riesgos hidrometeorológicos</a></li>
+    <li><a href="#es-cc">7. Cambio climático</a></li>
+    <li><a href="#es-adquisicion">8. Adquisición técnica de datos</a></li>
+    <li><a href="#es-datos">9. Datos y modelos — síntesis</a></li>
+    <li><a href="#es-centro">10. Arquitectura del Centro</a></li>
+    <li><a href="#es-vacios">11. Vacíos e investigación</a></li>
+    <li><a href="#es-conclusion">12. Conclusión</a></li>
+    <li><a href="#es-fuentes">13. Fuentes y bibliografía</a></li>
   </ol>
 </nav>
 
@@ -644,8 +645,169 @@
   </div>
 </section>
 
+<section id="es-extremos">
+  <h2>4. Lluvias intensas y eventos extremos</h2>
+
+  <p>El riesgo hidrometeorológico de Bogotá no se explica por la precipitación promedio sino por la <strong>cola derecha</strong> de la distribución: eventos cortos, intensos y localizados que saturan el drenaje urbano, disparan deslizamientos y producen avenidas torrenciales. Esta sección caracteriza la lluvia intensa como fenómeno distinto del régimen climatológico medio.</p>
+
+  <h3>4.1. Definición y umbrales</h3>
+
+  <p>No existe una definición universal de "lluvia intensa". Para Bogotá, se proponen los siguientes umbrales operativos, basados en la práctica internacional y en la capacidad del drenaje distrital:</p>
+
+  <table>
+    <tr><th>Categoría</th><th>Intensidad horaria</th><th>Acumulado 24 h</th><th>Impacto típico</th></tr>
+    <tr><td>Fuerte</td><td>10–25 mm/h</td><td>30–50 mm</td><td>encharcamientos puntuales</td></tr>
+    <tr><td>Muy fuerte</td><td>25–50 mm/h</td><td>50–80 mm</td><td>inundaciones, movilidad afectada</td></tr>
+    <tr><td>Extrema</td><td>50–100 mm/h</td><td>80–120 mm</td><td>inundaciones generalizadas, deslizamientos</td></tr>
+    <tr><td>Torrencial</td><td>&gt; 100 mm/h</td><td>&gt; 120 mm</td><td>avenidas torrenciales, daños severos</td></tr>
+  </table>
+
+  <p>La capacidad típica del drenaje pluvial urbano en Bogotá se ubica en el rango <strong>30–60 mm/h</strong>. Por encima de ese umbral, la generalización del encharcamiento es prácticamente inevitable y el riesgo se desplaza a la red de quebradas y a las laderas.</p>
+
+  <h3>4.2. Climatología de los extremos</h3>
+
+  <ul>
+    <li><strong>Máximo diario anual:</strong> típicamente entre 40 y 90 mm según estación y posición orográfica.</li>
+    <li><strong>Máximo horario anual:</strong> típicamente entre 20 y 50 mm.</li>
+    <li><strong>Eventos subhorarios (5–15 min):</strong> bursts convectivos pueden superar 20–30 mm.</li>
+    <li><strong>Estacionalidad:</strong> los extremos se concentran en los meses de transición (abril–mayo, octubre–noviembre), con probabilidad reforzada en La Niña.</li>
+    <li><strong>Distribución espacial:</strong> los Cerros Orientales y el piedemonte concentran los máximos absolutos; la Sabana suroccidental presenta menor magnitud pero mayor impacto operacional por la baja pendiente y la urbanización.</li>
+  </ul>
+
+  <h3>4.3. Curvas IDF (intensidad–duración–frecuencia)</h3>
+
+  <p>Las curvas IDF representan, para un periodo de retorno T, la relación entre la intensidad máxima de lluvia y la duración del evento. Son la base del dimensionamiento hidráulico urbano: alcantarillado pluvial, sumideros, canales, retenciones, drenaje vial. Sin IDF locales y actualizadas, todo cálculo de capacidad es ciego.</p>
+
+  <div class="figure">
+    <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg">
+      <line x1="60" y1="290" x2="780" y2="290" stroke="#333" stroke-width="1.5"/>
+      <line x1="60" y1="30" x2="60" y2="290" stroke="#333" stroke-width="1.5"/>
+      <g font-family="sans-serif" font-size="10" fill="#333" text-anchor="middle">
+        <text x="100" y="308">5 min</text>
+        <text x="195" y="308">15 min</text>
+        <text x="280" y="308">30 min</text>
+        <text x="365" y="308">1 h</text>
+        <text x="475" y="308">3 h</text>
+        <text x="560" y="308">6 h</text>
+        <text x="650" y="308">12 h</text>
+        <text x="735" y="308">24 h</text>
+      </g>
+      <text x="420" y="335" font-family="sans-serif" font-size="12" fill="#333" text-anchor="middle">Duración del evento (escala log.)</text>
+      <g font-family="sans-serif" font-size="10" fill="#333" text-anchor="end">
+        <text x="55" y="54">200</text>
+        <text x="55" y="104">100</text>
+        <text x="55" y="154">50</text>
+        <text x="55" y="204">25</text>
+        <text x="55" y="254">10</text>
+        <text x="55" y="284">5</text>
+      </g>
+      <text x="25" y="160" font-family="sans-serif" font-size="11" fill="#333" transform="rotate(-90 25 160)">Intensidad (mm/h, log.)</text>
+      <g stroke="#e0e0e0" stroke-width="0.5" stroke-dasharray="3,3">
+        <line x1="60" y1="50" x2="780" y2="50"/>
+        <line x1="60" y1="100" x2="780" y2="100"/>
+        <line x1="60" y1="150" x2="780" y2="150"/>
+        <line x1="60" y1="200" x2="780" y2="200"/>
+        <line x1="60" y1="250" x2="780" y2="250"/>
+      </g>
+      <rect x="60" y="130" width="720" height="50" fill="#f39c12" opacity="0.12"/>
+      <text x="420" y="125" font-family="sans-serif" font-size="10" fill="#a06800" text-anchor="middle" font-style="italic">Capacidad típica del drenaje urbano: 30–60 mm/h</text>
+      <path d="M 100 60 L 195 90 L 280 115 L 365 140 L 475 170 L 560 190 L 650 210 L 735 230" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+      <path d="M 100 80 L 195 110 L 280 135 L 365 160 L 475 190 L 560 210 L 650 230 L 735 250" fill="none" stroke="#e74c3c" stroke-width="2.5"/>
+      <path d="M 100 100 L 195 130 L 280 155 L 365 180 L 475 210 L 560 230 L 650 250 L 735 265" fill="none" stroke="#e67e22" stroke-width="2.5"/>
+      <path d="M 100 130 L 195 160 L 280 185 L 365 210 L 475 235 L 560 250 L 650 265 L 735 280" fill="none" stroke="#2c5f8d" stroke-width="2.5"/>
+      <g font-family="sans-serif" font-size="11">
+        <rect x="610" y="40" width="160" height="80" fill="#fff" stroke="#d0d0d0" stroke-width="1" rx="3"/>
+        <line x1="620" y1="55" x2="640" y2="55" stroke="#c0392b" stroke-width="2.5"/>
+        <text x="645" y="58" fill="#333">T = 100 años</text>
+        <line x1="620" y1="72" x2="640" y2="72" stroke="#e74c3c" stroke-width="2.5"/>
+        <text x="645" y="75" fill="#333">T = 25 años</text>
+        <line x1="620" y1="89" x2="640" y2="89" stroke="#e67e22" stroke-width="2.5"/>
+        <text x="645" y="92" fill="#333">T = 10 años</text>
+        <line x1="620" y1="106" x2="640" y2="106" stroke="#2c5f8d" stroke-width="2.5"/>
+        <text x="645" y="109" fill="#333">T = 2 años</text>
+      </g>
+    </svg>
+    <div class="caption">Figura 6. Concepto de curvas IDF aplicado a Bogotá: la intensidad máxima de lluvia decrece con la duración del evento y crece con el periodo de retorno T. La banda anaranjada marca el rango típico de capacidad del drenaje urbano (30–60 mm/h). Las curvas mostradas son ilustrativas; las IDF operativas deben calibrarse localmente con estaciones SAB/IDEAM.</div>
+    <div class="source">Esquema cualitativo elaborado para este informe. Referencias metodológicas: <a href="https://www.acueducto.com.co/" target="_blank">EAAB — Plan Maestro de Alcantarillado Pluvial</a>; Pulgarín & Poveda (2010) — IDF para Colombia.</div>
+  </div>
+
+  <p>Para Bogotá, las IDF de referencia son desarrolladas por la EAAB y por consultorías locales. Una limitación crítica: muchas curvas operativas se basan en series cortas (20–30 años) y no incorporan el efecto del cambio climático.</p>
+
+  <h3>4.4. Mecanismos físicos de los eventos intensos</h3>
+
+  <p>La lluvia intensa en Bogotá obedece a procesos físicos distintos según la duración:</p>
+
+  <ul>
+    <li><strong>Convección profunda local:</strong> celdas individuales sobre los Cerros que producen bursts de 5–30 min. Mecanismo dominante para extremos subhorarios.</li>
+    <li><strong>Sistemas convectivos de mesoescala (MCS):</strong> organizan varios cumulonimbus en líneas o complejos. Producen eventos de 1–6 h con amplios sectores afectados.</li>
+    <li><strong>Realce orográfico:</strong> la subida forzada del aire húmedo sobre los Cerros Orientales actúa como disparador y prolonga la duración del evento.</li>
+    <li><strong>Pozas frías (cold pools):</strong> vientos descendentes que pueden organizar tormentas secundarias y aumentar la intensidad localizada.</li>
+    <li><strong>Granizo:</strong> asociado a celdas con fuerte updraft y nivel de congelación bajo; Bogotá, por su altitud, tiene granizadas relativamente frecuentes.</li>
+    <li><strong>Eventos sinópticos prolongados:</strong> en La Niña fuerte, frentes y vaguadas pueden mantener lluvia estratiforme + convectiva por varios días seguidos.</li>
+  </ul>
+
+  <h3>4.5. Eventos históricos notables</h3>
+
+  <ul>
+    <li><strong>La Niña 2010–2011:</strong> el episodio más extremo registrado, con anomalías mensuales que superaron el 100 % en varios meses sobre la región andina; provocó inundaciones nacionales catastróficas y reactivó múltiples zonas inestables en Bogotá.</li>
+    <li><strong>Eventos recurrentes:</strong> sectores de Suba, Bosa, Kennedy, Tunjuelito y márgenes del río Fucha presentan inundaciones recurrentes por desbordamiento, mal drenaje o reflujo.</li>
+    <li><strong>El Niño 2015–2016:</strong> escenario inverso, con déficit prolongado, racionamiento de agua en zonas rurales del país y aumento del riesgo de incendios.</li>
+    <li><strong>Avenida torrencial de Mocoa (2017):</strong> aunque fuera del Distrito, ilustra el potencial andino de tormentas que producen flujos de detritos por acumulados de pocas horas.</li>
+  </ul>
+
+  <h3>4.6. Cambio climático e intensificación de extremos</h3>
+
+  <p>Existe un consenso físico robusto, recogido por el AR6 del IPCC, sobre la intensificación de la precipitación extrema bajo calentamiento global. Mecanismos:</p>
+
+  <ul>
+    <li><strong>Escalamiento de Clausius–Clapeyron (CC):</strong> la atmósfera puede contener ~7 % más vapor de agua por cada °C de calentamiento, lo que se traduce en aumentos esperados de la intensidad máxima diaria del orden de 7 %/°C.</li>
+    <li><strong>Escalamiento "super-CC":</strong> para eventos subhorarios convectivos, observaciones en latitudes medias muestran escalamientos de hasta 14 %/°C (Lenderink & van Meijgaard, 2008). La aplicación al trópico andino sigue siendo objeto de investigación, pero la dirección del cambio es coherente.</li>
+    <li><strong>Frecuencia de extremos:</strong> el AR6 reporta aumento robusto de la frecuencia y la magnitud de eventos extremos diarios en regiones tropicales montañosas.</li>
+  </ul>
+
+  <div class="callout">
+    <strong>Consecuencia crítica para Bogotá:</strong> el drenaje urbano dimensionado con IDF construidas a partir de series 1970–2000 estará progresivamente subdimensionado. Las curvas IDF deben actualizarse, idealmente con factores de cambio climático (<em>climate change uplift</em>) por horizonte de planeación.
+  </div>
+
+  <h3>4.7. Umbrales operativos y alertas</h3>
+
+  <p>El IDIGER opera un esquema de alertas por evento de lluvia que combina:</p>
+
+  <ul>
+    <li>lluvia acumulada observada (3 h, 6 h, 24 h);</li>
+    <li>lluvia pronosticada (horizonte 24–72 h);</li>
+    <li>condición de humedad antecedente del suelo;</li>
+    <li>inventario reciente de movimientos en masa;</li>
+    <li>niveles en cauces instrumentados.</li>
+  </ul>
+
+  <p>Las alertas se categorizan en <strong>amarilla</strong> (preparación), <strong>naranja</strong> (acción) y <strong>roja</strong> (emergencia), con protocolos de comunicación a entidades operativas (UAECOB, SDA, SDS, Movilidad, EAAB) y a la ciudadanía.</p>
+
+  <p>Para el Centro de Modelación, las prioridades son:</p>
+
+  <ol>
+    <li>Construir umbrales lluvia–impacto <strong>por microcuenca y UPL</strong>, calibrados con SIRE.</li>
+    <li>Integrar nowcasting (radar + IMERG) en la decisión de alerta para reducir la latencia.</li>
+    <li>Producir IDF futuras y comunicar la incertidumbre a los diseñadores hidráulicos.</li>
+    <li>Mantener una base histórica versionada de eventos intensos para reanálisis post-evento.</li>
+  </ol>
+
+  <div class="sources-box">
+    <h4>Literatura clave</h4>
+    <ul>
+      <li><a href="https://www.science.org/doi/10.1126/science.1208365" target="_blank">Trenberth (2011), <em>Changes in precipitation with climate change</em>, Climate Research</a></li>
+      <li><a href="https://www.nature.com/articles/ngeo262" target="_blank">Lenderink & van Meijgaard (2008), <em>Increase in hourly precipitation extremes beyond expectations from temperature changes</em>, Nature Geoscience</a></li>
+      <li><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2014RG000464" target="_blank">Westra et al. (2014), <em>Future changes to the intensity and frequency of short-duration extreme rainfall</em>, Reviews of Geophysics</a></li>
+      <li><a href="https://www.nature.com/articles/nature01092" target="_blank">Allen & Ingram (2002), <em>Constraints on future changes in climate and the hydrological cycle</em>, Nature</a></li>
+      <li><a href="https://link.springer.com/article/10.1007/s11069-011-9836-2" target="_blank">Hoyos et al. (2013), <em>Impact of the 2010–2011 La Niña phenomenon in Colombia</em>, Natural Hazards</a></li>
+      <li><a href="https://www.mdpi.com/2073-4441/11/2/379" target="_blank">Ávila et al. (2019), <em>Recent precipitation trends and floods in the Colombian Andes</em>, Water</a></li>
+      <li><a href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/" target="_blank">IPCC AR6 WG1 Ch. 11 — <em>Weather and Climate Extreme Events in a Changing Climate</em></a></li>
+    </ul>
+  </div>
+</section>
+
 <section id="es-enso">
-  <h2>4. Variabilidad interanual: ENSO y otros moduladores</h2>
+  <h2>5. Variabilidad interanual: ENSO y otros moduladores</h2>
 
   <p><strong>La Niña</strong> tiende a incrementar la precipitación (aumentos mensuales que pueden superar el 40 % en eventos moderados o fuertes). <strong>El Niño</strong> tiende a reducirla y a elevar la temperatura, con consecuencias sobre abastecimiento, incendios y sequía.</p>
 
@@ -713,25 +875,25 @@
 </section>
 
 <section id="es-riesgos">
-  <h2>5. Riesgos hidrometeorológicos</h2>
+  <h2>6. Riesgos hidrometeorológicos</h2>
 
-  <h3>5.1. Inundación urbana y encharcamiento</h3>
+  <h3>6.1. Inundación urbana y encharcamiento</h3>
   <p><strong>Causas:</strong> lluvia intensa subhoraria, impermeabilización, baja pendiente del occidente, drenaje superado, pérdida de humedales, ocupación de zonas bajas, obstrucción de sumideros, simultaneidad con hora pico.</p>
   <p><strong>Variables críticas:</strong> intensidad 5/10/30 min, acumulado 1–3 h, distribución sub-UPL, estado del drenaje, humedad de suelo previa.</p>
 
-  <h3>5.2. Avenidas torrenciales</h3>
+  <h3>6.2. Avenidas torrenciales</h3>
   <p>Asociadas a quebradas de los Cerros y a microcuencas con pendiente. Variables: intensidad 10–60 min sobre la microcuenca, tiempo de concentración, carga sólida, obstrucción, urbanización en ronda.</p>
 
-  <h3>5.3. Movimientos en masa</h3>
+  <h3>6.3. Movimientos en masa</h3>
   <p>Variables: lluvia acumulada 3/7/15/30 días, intensidad pico, geología, pendiente, cobertura, cortes antrópicos, humedad de suelo, inventario histórico.</p>
 
-  <h3>5.4. Incendios de cobertura vegetal</h3>
+  <h3>6.4. Incendios de cobertura vegetal</h3>
   <p>Variables: T máx, HR mín, viento, radiación, precipitación antecedente, índices de sequedad, combustible, presión antrópica. Cerros Orientales y sur del Distrito son los sectores más expuestos.</p>
 
-  <h3>5.5. Sequía y abastecimiento</h3>
+  <h3>6.5. Sequía y abastecimiento</h3>
   <p>Depende críticamente del sistema Chingaza, externo al Distrito. No puede modelarse solo con datos intra-urbanos: requiere precipitación regional, embalses, operación EAAB y ENSO.</p>
 
-  <h3>5.6. Estrés térmico urbano</h3>
+  <h3>6.6. Estrés térmico urbano</h3>
   <p>La <strong>temperatura mínima</strong> es tan crítica como la máxima. La isla de calor amplifica el calentamiento regional. La cobertura arbórea y la planificación verde son palancas con efecto físico medible.</p>
 
   <div class="sources-box">
@@ -746,12 +908,12 @@
 </section>
 
 <section id="es-cc">
-  <h2>6. Cambio climático: lectura crítica</h2>
+  <h2>7. Cambio climático: lectura crítica</h2>
 
-  <h3>6.1. Lo robusto</h3>
+  <h3>7.1. Lo robusto</h3>
   <p>Escenarios CMIP6/SSP con referencia 1991–2020, 25 modelos globales, periodos decadales 2021–2100, resolución 10×10 km. Señales: aumento de T media hasta +3 a +5 °C bajo SSP5-8.5, aumento de T mínima hasta +6 °C, redistribución estacional de lluvia.</p>
 
-  <h3>6.2. Lo insuficiente</h3>
+  <h3>7.2. Lo insuficiente</h3>
   <table>
     <tr><th>Limitación</th><th>Consecuencia</th></tr>
     <tr><td>Resolución 10×10 km</td><td>un píxel mezcla Cerros, ciudad densa, humedales y Sabana</td></tr>
@@ -761,7 +923,7 @@
     <tr><td>Lectura porcentual</td><td>+40 % en enero pueden ser pocos mm; +20 % en abril puede ser crítico</td></tr>
   </table>
 
-  <h3>6.3. Recomendaciones</h3>
+  <h3>7.3. Recomendaciones</h3>
   <ul>
     <li>Complementar CMIP6 con <strong>downscaling dinámico</strong> regional (WRF, RegCM).</li>
     <li>Construir <strong>IDF futuras</strong> (intensidad–duración–frecuencia) por UPL.</li>
@@ -779,11 +941,11 @@
 </section>
 
 <section id="es-adquisicion">
-  <h2>7. Adquisición técnica de datos: protocolos y código</h2>
+  <h2>8. Adquisición técnica de datos: protocolos y código</h2>
 
   <p>Esta sección documenta, para cada fuente prioritaria, el protocolo concreto de descarga: URL base, autenticación, lenguaje/cliente recomendado, formato esperado, frecuencia de actualización, volumen aproximado y notas de calibración local. El objetivo es que un ingeniero de datos del Centro pueda implementar el <em>pipeline</em> de ingesta sin ambigüedad.</p>
 
-  <h3>7.1. IDEAM — DHIME</h3>
+  <h3>8.1. IDEAM — DHIME</h3>
   <div class="tech-card">
     <h4>Sistema DHIME — datos hidrometeorológicos oficiales</h4>
     <div class="meta-row">
@@ -804,7 +966,7 @@
     <p><strong>Catálogo de estaciones:</strong> <a href="http://dhime.ideam.gov.co/atencionciudadano/" target="_blank">DHIME</a> · descarga del shapefile/CSV del CNE: <a href="https://www.ideam.gov.co/web/atencion-y-participacion-ciudadana/solicitud-de-informacion" target="_blank">IDEAM — Solicitud de información</a>.</p>
   </div>
 
-  <h3>7.2. SAB / IDIGER — Sistema de Alerta de Bogotá</h3>
+  <h3>8.2. SAB / IDIGER — Sistema de Alerta de Bogotá</h3>
   <div class="tech-card">
     <h4>SAB — estaciones distritales, radar y acumulados</h4>
     <div class="meta-row">
@@ -828,7 +990,7 @@ df.to_parquet(<span class="s">"sab_estaciones.parquet"</span>)</pre>
     <p><strong>Radar meteorológico:</strong> imágenes y mosaicos disponibles por IDIGER e IDEAM; formato GeoTIFF / NetCDF. Solicitud por canal institucional.</p>
   </div>
 
-  <h3>7.3. Copernicus CDS — ERA5 y ERA5-Land</h3>
+  <h3>8.3. Copernicus CDS — ERA5 y ERA5-Land</h3>
   <div class="tech-card">
     <h4>Reanálisis horarios globales (ECMWF)</h4>
     <div class="meta-row">
@@ -861,7 +1023,7 @@ c.retrieve(
     <p><strong>Volumen estimado:</strong> 5 años de 4 variables horarias sobre Bogotá ≈ 2–4 GB NetCDF comprimido.</p>
   </div>
 
-  <h3>7.4. NASA GPM IMERG — precipitación satelital cada 30 min</h3>
+  <h3>8.4. NASA GPM IMERG — precipitación satelital cada 30 min</h3>
   <div class="tech-card">
     <h4>IMERG V07 — precipitación 0,1° / 30 min</h4>
     <div class="meta-row">
@@ -886,7 +1048,7 @@ files = earthaccess.download(results, local_path=<span class="s">"./imerg_v07/"<
     <p><strong>Calibración local:</strong> imprescindible cruzar IMERG con red SAB/IDEAM antes de uso operativo — IMERG presenta sesgo orográfico negativo sobre Andes tropicales (cf. <a href="https://journals.ametsoc.org/view/journals/hydr/22/6/JHM-D-20-0237.1.xml" target="_blank">Manz et al., 2017</a>).</p>
   </div>
 
-  <h3>7.5. CHIRPS — precipitación 0,05° desde 1981</h3>
+  <h3>8.5. CHIRPS — precipitación 0,05° desde 1981</h3>
   <div class="tech-card">
     <h4>CHIRPS v2.0 — Climate Hazards InfraRed Precipitation with Stations</h4>
     <div class="meta-row">
@@ -910,7 +1072,7 @@ Path(<span class="s">"chirps"</span>).mkdir(exist_ok=<span class="k">True</span>
     <p><strong>Documentación:</strong> <a href="https://www.chc.ucsb.edu/data/chirps" target="_blank">CHIRPS — UCSB Climate Hazards Center</a> · referencia: <a href="https://www.nature.com/articles/sdata201566" target="_blank">Funk et al. (2015), <em>Scientific Data</em></a>.</p>
   </div>
 
-  <h3>7.6. NASA POWER — REST API multiparamétrica</h3>
+  <h3>8.6. NASA POWER — REST API multiparamétrica</h3>
   <div class="tech-card">
     <h4>POWER — Prediction Of Worldwide Energy Resources</h4>
     <div class="meta-row">
@@ -935,7 +1097,7 @@ df = pd.DataFrame(data)</pre>
     <p><strong>Documentación:</strong> <a href="https://power.larc.nasa.gov/docs/services/api/" target="_blank">NASA POWER API docs</a>.</p>
   </div>
 
-  <h3>7.7. CMIP6 / NEX-GDDP-CMIP6 — escenarios climáticos</h3>
+  <h3>8.7. CMIP6 / NEX-GDDP-CMIP6 — escenarios climáticos</h3>
   <div class="tech-card">
     <h4>NEX-GDDP-CMIP6 — escenarios a 0,25° (~25 km)</h4>
     <div class="meta-row">
@@ -956,7 +1118,7 @@ aws s3 cp --no-sign-request \
     <p><strong>CMIP6 nativo (no downscaled):</strong> via ESGF — <a href="https://esgf-node.llnl.gov/projects/cmip6/" target="_blank">esgf-node.llnl.gov/projects/cmip6</a>. Cliente Python: <a href="https://intake-esm.readthedocs.io/" target="_blank">intake-esm</a> + <a href="https://docs.xarray.dev/" target="_blank">xarray</a>.</p>
   </div>
 
-  <h3>7.8. Sentinel y Landsat — superficie terrestre</h3>
+  <h3>8.8. Sentinel y Landsat — superficie terrestre</h3>
   <div class="tech-card">
     <h4>Sentinel-2 / Sentinel-1 / Landsat 8-9</h4>
     <div class="meta-row">
@@ -982,7 +1144,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <p><strong>Uso clave para Bogotá:</strong> temperatura superficial (LST) Landsat 8-9 para mapas de isla de calor; NDVI/EVI Sentinel-2 para cobertura vegetal y SUDS; Sentinel-1 SAR para humedad de suelo y detección de inundaciones bajo nube.</p>
   </div>
 
-  <h3>7.9. Almacenamiento, formatos y control de calidad</h3>
+  <h3>8.9. Almacenamiento, formatos y control de calidad</h3>
 
   <p><strong>Formatos recomendados:</strong></p>
   <ul>
@@ -1013,7 +1175,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="es-datos">
-  <h2>8. Datos y modelos — síntesis</h2>
+  <h2>9. Datos y modelos — síntesis</h2>
 
   <div class="figure">
     <svg viewBox="0 0 920 420" xmlns="http://www.w3.org/2000/svg">
@@ -1069,7 +1231,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <div class="source">Esquema propio del informe.</div>
   </div>
 
-  <h3>8.1. Datos observacionales oficiales</h3>
+  <h3>9.1. Datos observacionales oficiales</h3>
   <ul>
     <li><a href="https://dhime.ideam.gov.co/atencionciudadano/" target="_blank"><strong>IDEAM DHIME</strong></a> — Portal oficial de descarga: precipitación, temperatura, humedad, viento, presión.</li>
     <li><a href="https://datosabiertos.bogota.gov.co/dataset/sab-sistema-de-alerta-de-bogota-idiger-bogota-d-c-15-10-2021" target="_blank"><strong>SAB / IDIGER</strong></a> — Estaciones, radar, acumulados, catálogo con metadatos.</li>
@@ -1079,7 +1241,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <li><a href="https://www.sire.gov.co/" target="_blank"><strong>SIRE</strong></a> — Inventario histórico de emergencias.</li>
   </ul>
 
-  <h3>8.2. Datos satelitales y reanálisis</h3>
+  <h3>9.2. Datos satelitales y reanálisis</h3>
   <table>
     <tr><th>Producto</th><th>Resolución</th><th>Uso</th></tr>
     <tr><td><a href="https://gpm.nasa.gov/data/imerg" target="_blank">GPM IMERG</a></td><td>0,1° / 30 min</td><td>ciclo horario, convección</td></tr>
@@ -1089,13 +1251,13 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <tr><td><a href="https://power.larc.nasa.gov/" target="_blank">NASA POWER</a></td><td>diario, multivariable</td><td>radiación, energía</td></tr>
     <tr><td><a href="https://landsat.gsfc.nasa.gov/" target="_blank">Landsat</a> / <a href="https://sentinels.copernicus.eu/" target="_blank">Sentinel</a></td><td>10–30 m</td><td>temperatura superficial, cobertura</td></tr>
   </table>
-  <p><em>Detalles de descarga, código y protocolos: véase la sección 7 — Adquisición técnica.</em></p>
+  <p><em>Detalles de descarga, código y protocolos: véase la sección 8 — Adquisición técnica.</em></p>
 </section>
 
 <section id="es-centro">
-  <h2>9. Arquitectura del Centro de Modelación</h2>
+  <h2>10. Arquitectura del Centro de Modelación</h2>
 
-  <h3>9.1. Sistema multiescala</h3>
+  <h3>10.1. Sistema multiescala</h3>
   <table>
     <tr><th>Horizonte</th><th>Escala temporal</th><th>Producto</th></tr>
     <tr><td>Operativo</td><td>minutos–horas</td><td>nowcasting, alertas tempranas</td></tr>
@@ -1122,7 +1284,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <div class="source">Esquema propio del informe.</div>
   </div>
 
-  <h3>9.2. Componentes técnicos</h3>
+  <h3>10.2. Componentes técnicos</h3>
   <ol>
     <li><strong>Núcleo de datos</strong> — estaciones unificadas (IDEAM, SAB, CAR, EAAB), radar, satélite, reanálisis, con control de calidad versionado.</li>
     <li><strong>Motor de nowcasting</strong> — fusión radar + IMERG, extrapolación de eco, alertas por microcuenca.</li>
@@ -1134,7 +1296,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="es-vacios">
-  <h2>10. Vacíos críticos y agenda de investigación</h2>
+  <h2>11. Vacíos críticos y agenda de investigación</h2>
   <ol>
     <li>Densificación de la red urbana de estaciones (suroccidente, sur, periferia rural).</li>
     <li>Calibración local de IMERG y CHIRPS sobre Bogotá y la Sabana.</li>
@@ -1147,13 +1309,13 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="es-conclusion">
-  <h2>11. Conclusión</h2>
+  <h2>12. Conclusión</h2>
   <p>Bogotá enfrenta un riesgo hidrometeorológico que no se explica por su volumen anual de lluvia, sino por la <strong>simultaneidad</strong> de lluvia convectiva de tarde, extremos subhorarios, modulación ENSO, microcuencas con fuerte pendiente, urbanización impermeable, pérdida de humedales, obstrucción de drenajes, isla de calor y exposición social. El cambio climático actúa como amplificador, no como causa única.</p>
   <p>El Centro de Modelación debe construirse como un <strong>sistema multiescala</strong> que integre estaciones, radar, satélite, reanálisis, escenarios climáticos y datos urbanos, con productos diferenciados por <strong>UPL, microcuenca, ventana horaria y horizonte temporal</strong>.</p>
 </section>
 
 <section id="es-fuentes">
-  <h2>12. Fuentes, bibliografía y enlaces</h2>
+  <h2>13. Fuentes, bibliografía y enlaces</h2>
 
   <h3 class="biblio-theme">A. Portales y bases de datos institucionales — Colombia / Bogotá</h3>
   <ul class="biblio-list">
@@ -1263,15 +1425,16 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <li><a href="#fr-cadre">1. Cadre physico-climatique</a></li>
     <li><a href="#fr-climato">2. Climatologie observée</a></li>
     <li><a href="#fr-cycle">3. Cycle horaire et convection</a></li>
-    <li><a href="#fr-enso">4. Variabilité interannuelle et ENSO</a></li>
-    <li><a href="#fr-risques">5. Risques hydrométéorologiques</a></li>
-    <li><a href="#fr-cc">6. Changement climatique</a></li>
-    <li><a href="#fr-acquisition">7. Acquisition technique des données</a></li>
-    <li><a href="#fr-donnees">8. Données et modèles — synthèse</a></li>
-    <li><a href="#fr-centre">9. Architecture du Centre</a></li>
-    <li><a href="#fr-lacunes">10. Lacunes et recherche</a></li>
-    <li><a href="#fr-conclusion">11. Conclusion</a></li>
-    <li><a href="#fr-sources">12. Sources et bibliographie</a></li>
+    <li><a href="#fr-extremes">4. Pluies intenses et extrêmes</a></li>
+    <li><a href="#fr-enso">5. Variabilité interannuelle et ENSO</a></li>
+    <li><a href="#fr-risques">6. Risques hydrométéorologiques</a></li>
+    <li><a href="#fr-cc">7. Changement climatique</a></li>
+    <li><a href="#fr-acquisition">8. Acquisition technique des données</a></li>
+    <li><a href="#fr-donnees">9. Données et modèles — synthèse</a></li>
+    <li><a href="#fr-centre">10. Architecture du Centre</a></li>
+    <li><a href="#fr-lacunes">11. Lacunes et recherche</a></li>
+    <li><a href="#fr-conclusion">12. Conclusion</a></li>
+    <li><a href="#fr-sources">13. Sources et bibliographie</a></li>
   </ol>
 </nav>
 
@@ -1555,8 +1718,169 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
   </div>
 </section>
 
+<section id="fr-extremes">
+  <h2>4. Pluies intenses et événements extrêmes</h2>
+
+  <p>Le risque hydrométéorologique de Bogotá ne s'explique pas par la précipitation moyenne mais par la <strong>queue droite</strong> de la distribution : des événements courts, intenses et localisés qui saturent le drainage urbain, déclenchent des glissements et produisent des crues torrentielles. Cette section caractérise la pluie intense comme un phénomène distinct du régime climatologique moyen.</p>
+
+  <h3>4.1. Définition et seuils</h3>
+
+  <p>Il n'existe pas de définition universelle de la « pluie intense ». Pour Bogotá, les seuils opérationnels proposés ci-dessous se fondent sur la pratique internationale et sur la capacité du drainage distrital :</p>
+
+  <table>
+    <tr><th>Catégorie</th><th>Intensité horaire</th><th>Cumul 24 h</th><th>Impact typique</th></tr>
+    <tr><td>Forte</td><td>10–25 mm/h</td><td>30–50 mm</td><td>engorgements ponctuels</td></tr>
+    <tr><td>Très forte</td><td>25–50 mm/h</td><td>50–80 mm</td><td>inondations, mobilité affectée</td></tr>
+    <tr><td>Extrême</td><td>50–100 mm/h</td><td>80–120 mm</td><td>inondations généralisées, glissements</td></tr>
+    <tr><td>Torrentielle</td><td>&gt; 100 mm/h</td><td>&gt; 120 mm</td><td>crues torrentielles, dommages sévères</td></tr>
+  </table>
+
+  <p>La capacité typique du drainage pluvial urbain à Bogotá se situe dans la fourchette <strong>30–60 mm/h</strong>. Au-dessus de ce seuil, la généralisation des engorgements est pratiquement inévitable et le risque se déplace vers le réseau de ravines et vers les versants.</p>
+
+  <h3>4.2. Climatologie des extrêmes</h3>
+
+  <ul>
+    <li><strong>Maximum quotidien annuel :</strong> typiquement entre 40 et 90 mm selon la station et la position orographique.</li>
+    <li><strong>Maximum horaire annuel :</strong> typiquement entre 20 et 50 mm.</li>
+    <li><strong>Événements sub-horaires (5–15 min) :</strong> des bursts convectifs peuvent dépasser 20–30 mm.</li>
+    <li><strong>Saisonnalité :</strong> les extrêmes se concentrent dans les mois de transition (avril–mai, octobre–novembre), avec une probabilité renforcée en La Niña.</li>
+    <li><strong>Distribution spatiale :</strong> les Cerros Orientales et le piémont concentrent les maxima absolus ; la Sabana sud-ouest présente une magnitude moindre mais un impact opérationnel plus fort en raison de la faible pente et de l'urbanisation.</li>
+  </ul>
+
+  <h3>4.3. Courbes IDF (intensité–durée–fréquence)</h3>
+
+  <p>Les courbes IDF représentent, pour une période de retour T, la relation entre l'intensité maximale de pluie et la durée de l'événement. Elles sont la base du dimensionnement hydraulique urbain : collecteurs pluviaux, avaloirs, canaux, bassins de rétention, drainage routier. Sans IDF locales et à jour, tout calcul de capacité est aveugle.</p>
+
+  <div class="figure">
+    <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg">
+      <line x1="60" y1="290" x2="780" y2="290" stroke="#333" stroke-width="1.5"/>
+      <line x1="60" y1="30" x2="60" y2="290" stroke="#333" stroke-width="1.5"/>
+      <g font-family="sans-serif" font-size="10" fill="#333" text-anchor="middle">
+        <text x="100" y="308">5 min</text>
+        <text x="195" y="308">15 min</text>
+        <text x="280" y="308">30 min</text>
+        <text x="365" y="308">1 h</text>
+        <text x="475" y="308">3 h</text>
+        <text x="560" y="308">6 h</text>
+        <text x="650" y="308">12 h</text>
+        <text x="735" y="308">24 h</text>
+      </g>
+      <text x="420" y="335" font-family="sans-serif" font-size="12" fill="#333" text-anchor="middle">Durée de l'événement (échelle log.)</text>
+      <g font-family="sans-serif" font-size="10" fill="#333" text-anchor="end">
+        <text x="55" y="54">200</text>
+        <text x="55" y="104">100</text>
+        <text x="55" y="154">50</text>
+        <text x="55" y="204">25</text>
+        <text x="55" y="254">10</text>
+        <text x="55" y="284">5</text>
+      </g>
+      <text x="25" y="160" font-family="sans-serif" font-size="11" fill="#333" transform="rotate(-90 25 160)">Intensité (mm/h, log.)</text>
+      <g stroke="#e0e0e0" stroke-width="0.5" stroke-dasharray="3,3">
+        <line x1="60" y1="50" x2="780" y2="50"/>
+        <line x1="60" y1="100" x2="780" y2="100"/>
+        <line x1="60" y1="150" x2="780" y2="150"/>
+        <line x1="60" y1="200" x2="780" y2="200"/>
+        <line x1="60" y1="250" x2="780" y2="250"/>
+      </g>
+      <rect x="60" y="130" width="720" height="50" fill="#f39c12" opacity="0.12"/>
+      <text x="420" y="125" font-family="sans-serif" font-size="10" fill="#a06800" text-anchor="middle" font-style="italic">Capacité typique du drainage urbain : 30–60 mm/h</text>
+      <path d="M 100 60 L 195 90 L 280 115 L 365 140 L 475 170 L 560 190 L 650 210 L 735 230" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+      <path d="M 100 80 L 195 110 L 280 135 L 365 160 L 475 190 L 560 210 L 650 230 L 735 250" fill="none" stroke="#e74c3c" stroke-width="2.5"/>
+      <path d="M 100 100 L 195 130 L 280 155 L 365 180 L 475 210 L 560 230 L 650 250 L 735 265" fill="none" stroke="#e67e22" stroke-width="2.5"/>
+      <path d="M 100 130 L 195 160 L 280 185 L 365 210 L 475 235 L 560 250 L 650 265 L 735 280" fill="none" stroke="#2c5f8d" stroke-width="2.5"/>
+      <g font-family="sans-serif" font-size="11">
+        <rect x="610" y="40" width="160" height="80" fill="#fff" stroke="#d0d0d0" stroke-width="1" rx="3"/>
+        <line x1="620" y1="55" x2="640" y2="55" stroke="#c0392b" stroke-width="2.5"/>
+        <text x="645" y="58" fill="#333">T = 100 ans</text>
+        <line x1="620" y1="72" x2="640" y2="72" stroke="#e74c3c" stroke-width="2.5"/>
+        <text x="645" y="75" fill="#333">T = 25 ans</text>
+        <line x1="620" y1="89" x2="640" y2="89" stroke="#e67e22" stroke-width="2.5"/>
+        <text x="645" y="92" fill="#333">T = 10 ans</text>
+        <line x1="620" y1="106" x2="640" y2="106" stroke="#2c5f8d" stroke-width="2.5"/>
+        <text x="645" y="109" fill="#333">T = 2 ans</text>
+      </g>
+    </svg>
+    <div class="caption">Figure 6. Concept des courbes IDF appliqué à Bogotá : l'intensité maximale de pluie décroît avec la durée de l'événement et croît avec la période de retour T. La bande orangée marque la fourchette typique de capacité du drainage urbain (30–60 mm/h). Les courbes représentées sont illustratives ; les IDF opérationnelles doivent être calibrées localement avec les stations SAB/IDEAM.</div>
+    <div class="source">Schéma qualitatif élaboré pour ce rapport. Références méthodologiques : <a href="https://www.acueducto.com.co/" target="_blank">EAAB — Plan Maestro de Alcantarillado Pluvial</a> ; Pulgarín & Poveda (2010) — IDF pour la Colombie.</div>
+  </div>
+
+  <p>Pour Bogotá, les IDF de référence sont développées par l'EAAB et par des bureaux d'études locaux. Limite critique : nombre de courbes opérationnelles reposent sur des séries courtes (20–30 ans) et n'incorporent pas l'effet du changement climatique.</p>
+
+  <h3>4.4. Mécanismes physiques des événements intenses</h3>
+
+  <p>La pluie intense à Bogotá obéit à des processus physiques distincts selon la durée :</p>
+
+  <ul>
+    <li><strong>Convection profonde locale :</strong> cellules isolées sur les Cerros produisant des bursts de 5–30 min. Mécanisme dominant pour les extrêmes sub-horaires.</li>
+    <li><strong>Systèmes convectifs de méso-échelle (MCS) :</strong> organisent plusieurs cumulonimbus en lignes ou complexes. Produisent des événements de 1–6 h avec de larges secteurs affectés.</li>
+    <li><strong>Renforcement orographique :</strong> l'ascendance forcée de l'air humide sur les Cerros Orientales agit comme déclencheur et prolonge la durée de l'événement.</li>
+    <li><strong>Poches froides (cold pools) :</strong> vents descendants qui peuvent organiser des orages secondaires et augmenter l'intensité localisée.</li>
+    <li><strong>Grêle :</strong> associée à des cellules à fort updraft et à un niveau de congélation bas ; Bogotá, par son altitude, connaît des chutes de grêle relativement fréquentes.</li>
+    <li><strong>Événements synoptiques prolongés :</strong> en La Niña forte, fronts et talwegs peuvent maintenir une pluie stratiforme + convective sur plusieurs jours.</li>
+  </ul>
+
+  <h3>4.5. Événements historiques notables</h3>
+
+  <ul>
+    <li><strong>La Niña 2010–2011 :</strong> l'épisode le plus extrême enregistré, avec des anomalies mensuelles dépassant 100 % plusieurs mois durant sur la région andine ; a provoqué des inondations nationales catastrophiques et réactivé plusieurs zones instables à Bogotá.</li>
+    <li><strong>Événements récurrents :</strong> les secteurs de Suba, Bosa, Kennedy, Tunjuelito et les rives du río Fucha connaissent des inondations récurrentes par débordement, mauvais drainage ou reflux.</li>
+    <li><strong>El Niño 2015–2016 :</strong> scénario inverse, déficit prolongé, rationnement d'eau dans les zones rurales et accroissement du risque d'incendie.</li>
+    <li><strong>Crue torrentielle de Mocoa (2017) :</strong> hors du District, mais illustre le potentiel andin d'orages produisant des coulées de débris à partir de cumuls de quelques heures.</li>
+  </ul>
+
+  <h3>4.6. Changement climatique et intensification des extrêmes</h3>
+
+  <p>Il existe un consensus physique robuste, repris par l'AR6 du GIEC, sur l'intensification de la précipitation extrême sous réchauffement climatique. Les mécanismes :</p>
+
+  <ul>
+    <li><strong>Loi de Clausius–Clapeyron (CC) :</strong> l'atmosphère peut contenir ~7 % de vapeur d'eau en plus par °C de réchauffement, ce qui se traduit par des hausses attendues de l'intensité maximale quotidienne de l'ordre de 7 %/°C.</li>
+    <li><strong>Scaling « super-CC » :</strong> pour les événements sub-horaires convectifs, des observations en moyennes latitudes montrent des taux pouvant atteindre 14 %/°C (Lenderink & van Meijgaard, 2008). L'application aux tropiques andins reste sujet de recherche, mais la direction du changement est cohérente.</li>
+    <li><strong>Fréquence des extrêmes :</strong> l'AR6 rapporte une augmentation robuste de la fréquence et de la magnitude des événements extrêmes quotidiens en régions tropicales montagneuses.</li>
+  </ul>
+
+  <div class="callout">
+    <strong>Conséquence critique pour Bogotá :</strong> le drainage urbain dimensionné avec des IDF construites à partir de séries 1970–2000 sera progressivement sous-dimensionné. Les courbes IDF doivent être mises à jour, idéalement avec des facteurs de changement climatique (<em>climate change uplift</em>) par horizon de planification.
+  </div>
+
+  <h3>4.7. Seuils opérationnels et alertes</h3>
+
+  <p>L'IDIGER opère un schéma d'alertes par événement pluvieux qui combine :</p>
+
+  <ul>
+    <li>pluie cumulée observée (3 h, 6 h, 24 h) ;</li>
+    <li>pluie prévue (horizon 24–72 h) ;</li>
+    <li>condition d'humidité antécédente du sol ;</li>
+    <li>inventaire récent de mouvements de terrain ;</li>
+    <li>niveaux dans les cours d'eau instrumentés.</li>
+  </ul>
+
+  <p>Les alertes sont catégorisées en <strong>jaune</strong> (préparation), <strong>orange</strong> (action) et <strong>rouge</strong> (urgence), avec des protocoles de communication vers les entités opérationnelles (UAECOB, SDA, SDS, Mobilité, EAAB) et la population.</p>
+
+  <p>Pour le Centre de Modélisation, les priorités sont :</p>
+
+  <ol>
+    <li>Construire des seuils pluie–impact <strong>par micro-bassin et UPL</strong>, calibrés avec SIRE.</li>
+    <li>Intégrer le nowcasting (radar + IMERG) dans la décision d'alerte pour réduire la latence.</li>
+    <li>Produire des IDF futures et communiquer l'incertitude aux concepteurs hydrauliques.</li>
+    <li>Maintenir une base historique versionnée des événements intenses pour le réanalyse post-événement.</li>
+  </ol>
+
+  <div class="sources-box">
+    <h4>Littérature clé</h4>
+    <ul>
+      <li><a href="https://www.science.org/doi/10.1126/science.1208365" target="_blank">Trenberth (2011), <em>Changes in precipitation with climate change</em>, Climate Research</a></li>
+      <li><a href="https://www.nature.com/articles/ngeo262" target="_blank">Lenderink & van Meijgaard (2008), <em>Increase in hourly precipitation extremes beyond expectations from temperature changes</em>, Nature Geoscience</a></li>
+      <li><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2014RG000464" target="_blank">Westra et al. (2014), <em>Future changes to the intensity and frequency of short-duration extreme rainfall</em>, Reviews of Geophysics</a></li>
+      <li><a href="https://www.nature.com/articles/nature01092" target="_blank">Allen & Ingram (2002), <em>Constraints on future changes in climate and the hydrological cycle</em>, Nature</a></li>
+      <li><a href="https://link.springer.com/article/10.1007/s11069-011-9836-2" target="_blank">Hoyos et al. (2013), <em>Impact of the 2010–2011 La Niña phenomenon in Colombia</em>, Natural Hazards</a></li>
+      <li><a href="https://www.mdpi.com/2073-4441/11/2/379" target="_blank">Ávila et al. (2019), <em>Recent precipitation trends and floods in the Colombian Andes</em>, Water</a></li>
+      <li><a href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/" target="_blank">IPCC AR6 WG1 Ch. 11 — <em>Weather and Climate Extreme Events in a Changing Climate</em></a></li>
+    </ul>
+  </div>
+</section>
+
 <section id="fr-enso">
-  <h2>4. Variabilité interannuelle : ENSO et autres modulateurs</h2>
+  <h2>5. Variabilité interannuelle : ENSO et autres modulateurs</h2>
 
   <p><strong>La Niña</strong> tend à augmenter les précipitations (hausses mensuelles pouvant dépasser 40 % lors d'épisodes modérés ou forts). <strong>El Niño</strong> tend à les réduire et à élever la température, avec des conséquences sur l'approvisionnement, les incendies et la sécheresse.</p>
 
@@ -1624,25 +1948,25 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="fr-risques">
-  <h2>5. Risques hydrométéorologiques</h2>
+  <h2>6. Risques hydrométéorologiques</h2>
 
-  <h3>5.1. Inondation urbaine et engorgement</h3>
+  <h3>6.1. Inondation urbaine et engorgement</h3>
   <p><strong>Causes :</strong> pluie intense sub-horaire, imperméabilisation, faible pente de l'ouest, drainage dépassé, perte des zones humides, occupation des zones basses, obstruction des avaloirs, simultanéité avec l'heure de pointe.</p>
   <p><strong>Variables critiques :</strong> intensité 5/10/30 min, cumul 1–3 h, distribution sub-UPL, état du drainage, humidité du sol antérieure.</p>
 
-  <h3>5.2. Crues torrentielles</h3>
+  <h3>6.2. Crues torrentielles</h3>
   <p>Associées aux ravines des Cerros et aux micro-bassins en pente. Variables : intensité 10–60 min sur le micro-bassin, temps de concentration, charge solide, obstruction, urbanisation des berges.</p>
 
-  <h3>5.3. Mouvements de terrain</h3>
+  <h3>6.3. Mouvements de terrain</h3>
   <p>Variables : pluie cumulée 3/7/15/30 jours, intensité de pointe, géologie, pente, couverture végétale, terrassements, humidité du sol, inventaire historique.</p>
 
-  <h3>5.4. Incendies de végétation</h3>
+  <h3>6.4. Incendies de végétation</h3>
   <p>Variables : T max, HR min, vent, rayonnement, pluie antécédente, indices de sécheresse, combustible, pression anthropique. Les Cerros Orientales et le sud du District sont les secteurs les plus exposés.</p>
 
-  <h3>5.5. Sécheresse et approvisionnement</h3>
+  <h3>6.5. Sécheresse et approvisionnement</h3>
   <p>Dépend de manière critique du système Chingaza, situé hors du District. La modélisation ne peut pas reposer uniquement sur des données intra-urbaines : elle exige précipitation régionale, niveaux des réservoirs, opération EAAB et état ENSO.</p>
 
-  <h3>5.6. Stress thermique urbain</h3>
+  <h3>6.6. Stress thermique urbain</h3>
   <p>La <strong>température minimale</strong> est aussi critique que la maximale. L'îlot de chaleur amplifie le réchauffement régional. La canopée et la planification verte sont des leviers à effet physique mesurable.</p>
 
   <div class="sources-box">
@@ -1657,12 +1981,12 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="fr-cc">
-  <h2>6. Changement climatique : lecture critique</h2>
+  <h2>7. Changement climatique : lecture critique</h2>
 
-  <h3>6.1. Ce qui est robuste</h3>
+  <h3>7.1. Ce qui est robuste</h3>
   <p>Scénarios CMIP6/SSP avec référence 1991–2020, 25 modèles globaux, périodes décennales 2021–2100, résolution 10×10 km. Signaux : hausse de T moyenne jusqu'à +3 à +5 °C sous SSP5-8.5, hausse de T minimale jusqu'à +6 °C, redistribution saisonnière des pluies.</p>
 
-  <h3>6.2. Ce qui est insuffisant</h3>
+  <h3>7.2. Ce qui est insuffisant</h3>
   <table>
     <tr><th>Limitation</th><th>Conséquence</th></tr>
     <tr><td>Résolution 10×10 km</td><td>un pixel mélange Cerros, ville dense, zones humides et Sabana</td></tr>
@@ -1672,7 +1996,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <tr><td>Lecture en pourcentage</td><td>+40 % en janvier = peu de mm ; +20 % en avril peut être critique</td></tr>
   </table>
 
-  <h3>6.3. Recommandations</h3>
+  <h3>7.3. Recommandations</h3>
   <ul>
     <li>Compléter CMIP6 par un <strong>downscaling dynamique</strong> régional (WRF, RegCM).</li>
     <li>Construire des <strong>IDF futures</strong> (intensité–durée–fréquence) par UPL.</li>
@@ -1690,11 +2014,11 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="fr-acquisition">
-  <h2>7. Acquisition technique des données : protocoles et code</h2>
+  <h2>8. Acquisition technique des données : protocoles et code</h2>
 
   <p>Cette section documente, pour chaque source prioritaire, le protocole concret de téléchargement : URL de base, authentification, langage/client recommandé, format attendu, fréquence de mise à jour, volume approximatif et notes de calibration locale. L'objectif est qu'un ingénieur de données du Centre puisse implémenter le <em>pipeline</em> d'ingestion sans ambiguïté.</p>
 
-  <h3>7.1. IDEAM — DHIME</h3>
+  <h3>8.1. IDEAM — DHIME</h3>
   <div class="tech-card">
     <h4>Système DHIME — données hydrométéorologiques officielles</h4>
     <div class="meta-row">
@@ -1715,7 +2039,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <p><strong>Catalogue des stations :</strong> <a href="http://dhime.ideam.gov.co/atencionciudadano/" target="_blank">DHIME</a> · accès au shapefile/CSV du CNE : <a href="https://www.ideam.gov.co/web/atencion-y-participacion-ciudadana/solicitud-de-informacion" target="_blank">IDEAM — Demande d'information</a>.</p>
   </div>
 
-  <h3>7.2. SAB / IDIGER — Système d'Alerte de Bogotá</h3>
+  <h3>8.2. SAB / IDIGER — Système d'Alerte de Bogotá</h3>
   <div class="tech-card">
     <h4>SAB — stations distritales, radar et cumuls</h4>
     <div class="meta-row">
@@ -1739,7 +2063,7 @@ df.to_parquet(<span class="s">"sab_stations.parquet"</span>)</pre>
     <p><strong>Radar météorologique :</strong> images et mosaïques disponibles auprès d'IDIGER et IDEAM ; format GeoTIFF / NetCDF. Demande par canal institutionnel.</p>
   </div>
 
-  <h3>7.3. Copernicus CDS — ERA5 et ERA5-Land</h3>
+  <h3>8.3. Copernicus CDS — ERA5 et ERA5-Land</h3>
   <div class="tech-card">
     <h4>Réanalyses horaires globales (ECMWF)</h4>
     <div class="meta-row">
@@ -1772,7 +2096,7 @@ c.retrieve(
     <p><strong>Volume estimé :</strong> 5 ans, 4 variables horaires sur Bogotá ≈ 2–4 Go NetCDF compressé.</p>
   </div>
 
-  <h3>7.4. NASA GPM IMERG — précipitation satellitaire 30 min</h3>
+  <h3>8.4. NASA GPM IMERG — précipitation satellitaire 30 min</h3>
   <div class="tech-card">
     <h4>IMERG V07 — précipitation 0,1° / 30 min</h4>
     <div class="meta-row">
@@ -1797,7 +2121,7 @@ files = earthaccess.download(results, local_path=<span class="s">"./imerg_v07/"<
     <p><strong>Calibration locale :</strong> indispensable de croiser IMERG avec le réseau SAB/IDEAM avant usage opérationnel — IMERG présente un biais orographique négatif sur les Andes tropicales (cf. <a href="https://journals.ametsoc.org/view/journals/hydr/22/6/JHM-D-20-0237.1.xml" target="_blank">Manz et al., 2017</a>).</p>
   </div>
 
-  <h3>7.5. CHIRPS — précipitation 0,05° depuis 1981</h3>
+  <h3>8.5. CHIRPS — précipitation 0,05° depuis 1981</h3>
   <div class="tech-card">
     <h4>CHIRPS v2.0 — Climate Hazards InfraRed Precipitation with Stations</h4>
     <div class="meta-row">
@@ -1821,7 +2145,7 @@ Path(<span class="s">"chirps"</span>).mkdir(exist_ok=<span class="k">True</span>
     <p><strong>Documentation :</strong> <a href="https://www.chc.ucsb.edu/data/chirps" target="_blank">CHIRPS — UCSB Climate Hazards Center</a> · référence : <a href="https://www.nature.com/articles/sdata201566" target="_blank">Funk et al. (2015), <em>Scientific Data</em></a>.</p>
   </div>
 
-  <h3>7.6. NASA POWER — API REST multivariable</h3>
+  <h3>8.6. NASA POWER — API REST multivariable</h3>
   <div class="tech-card">
     <h4>POWER — Prediction Of Worldwide Energy Resources</h4>
     <div class="meta-row">
@@ -1846,7 +2170,7 @@ df = pd.DataFrame(data)</pre>
     <p><strong>Documentation :</strong> <a href="https://power.larc.nasa.gov/docs/services/api/" target="_blank">NASA POWER API docs</a>.</p>
   </div>
 
-  <h3>7.7. CMIP6 / NEX-GDDP-CMIP6 — scénarios climatiques</h3>
+  <h3>8.7. CMIP6 / NEX-GDDP-CMIP6 — scénarios climatiques</h3>
   <div class="tech-card">
     <h4>NEX-GDDP-CMIP6 — scénarios à 0,25° (~25 km)</h4>
     <div class="meta-row">
@@ -1867,7 +2191,7 @@ aws s3 cp --no-sign-request \
     <p><strong>CMIP6 natif (non descendu) :</strong> via ESGF — <a href="https://esgf-node.llnl.gov/projects/cmip6/" target="_blank">esgf-node.llnl.gov/projects/cmip6</a>. Client Python : <a href="https://intake-esm.readthedocs.io/" target="_blank">intake-esm</a> + <a href="https://docs.xarray.dev/" target="_blank">xarray</a>.</p>
   </div>
 
-  <h3>7.8. Sentinel et Landsat — surface terrestre</h3>
+  <h3>8.8. Sentinel et Landsat — surface terrestre</h3>
   <div class="tech-card">
     <h4>Sentinel-2 / Sentinel-1 / Landsat 8-9</h4>
     <div class="meta-row">
@@ -1893,7 +2217,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <p><strong>Usage clé pour Bogotá :</strong> température de surface (LST) Landsat 8-9 pour cartographier l'îlot de chaleur ; NDVI/EVI Sentinel-2 pour la couverture végétale et les SUDS ; Sentinel-1 SAR pour l'humidité de sol et la détection d'inondations sous nuage.</p>
   </div>
 
-  <h3>7.9. Stockage, formats et contrôle qualité</h3>
+  <h3>8.9. Stockage, formats et contrôle qualité</h3>
 
   <p><strong>Formats recommandés :</strong></p>
   <ul>
@@ -1924,7 +2248,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="fr-donnees">
-  <h2>8. Données et modèles — synthèse</h2>
+  <h2>9. Données et modèles — synthèse</h2>
 
   <div class="figure">
     <svg viewBox="0 0 920 420" xmlns="http://www.w3.org/2000/svg">
@@ -1980,7 +2304,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <div class="source">Schéma original du rapport.</div>
   </div>
 
-  <h3>8.1. Données d'observation officielles</h3>
+  <h3>9.1. Données d'observation officielles</h3>
   <ul>
     <li><a href="https://dhime.ideam.gov.co/atencionciudadano/" target="_blank"><strong>IDEAM DHIME</strong></a> — Portail officiel de téléchargement : précipitation, température, humidité, vent, pression.</li>
     <li><a href="https://datosabiertos.bogota.gov.co/dataset/sab-sistema-de-alerta-de-bogota-idiger-bogota-d-c-15-10-2021" target="_blank"><strong>SAB / IDIGER</strong></a> — Stations, radar, cumuls, catalogue avec métadonnées.</li>
@@ -1990,7 +2314,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <li><a href="https://www.sire.gov.co/" target="_blank"><strong>SIRE</strong></a> — Inventaire historique des urgences.</li>
   </ul>
 
-  <h3>8.2. Données satellitaires et réanalyses</h3>
+  <h3>9.2. Données satellitaires et réanalyses</h3>
   <table>
     <tr><th>Produit</th><th>Résolution</th><th>Usage</th></tr>
     <tr><td><a href="https://gpm.nasa.gov/data/imerg" target="_blank">GPM IMERG</a></td><td>0,1° / 30 min</td><td>cycle horaire, convection</td></tr>
@@ -2000,13 +2324,13 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <tr><td><a href="https://power.larc.nasa.gov/" target="_blank">NASA POWER</a></td><td>quotidien, multivariable</td><td>rayonnement, énergie</td></tr>
     <tr><td><a href="https://landsat.gsfc.nasa.gov/" target="_blank">Landsat</a> / <a href="https://sentinels.copernicus.eu/" target="_blank">Sentinel</a></td><td>10–30 m</td><td>température de surface, couverture</td></tr>
   </table>
-  <p><em>Détails de téléchargement, code et protocoles : voir la section 7 — Acquisition technique.</em></p>
+  <p><em>Détails de téléchargement, code et protocoles : voir la section 8 — Acquisition technique.</em></p>
 </section>
 
 <section id="fr-centre">
-  <h2>9. Architecture du Centre de Modélisation</h2>
+  <h2>10. Architecture du Centre de Modélisation</h2>
 
-  <h3>9.1. Système multi-échelle</h3>
+  <h3>10.1. Système multi-échelle</h3>
   <table>
     <tr><th>Horizon</th><th>Échelle temporelle</th><th>Produit</th></tr>
     <tr><td>Opérationnel</td><td>minutes–heures</td><td>nowcasting, alertes précoces</td></tr>
@@ -2033,7 +2357,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
     <div class="source">Schéma original du rapport.</div>
   </div>
 
-  <h3>9.2. Composants techniques</h3>
+  <h3>10.2. Composants techniques</h3>
   <ol>
     <li><strong>Noyau de données</strong> — stations unifiées (IDEAM, SAB, CAR, EAAB), radar, satellite, réanalyses, avec contrôle de qualité versionné.</li>
     <li><strong>Moteur de nowcasting</strong> — fusion radar + IMERG, extrapolation d'écho, alertes par micro-bassin.</li>
@@ -2045,7 +2369,7 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="fr-lacunes">
-  <h2>10. Lacunes critiques et agenda de recherche</h2>
+  <h2>11. Lacunes critiques et agenda de recherche</h2>
   <ol>
     <li>Densification du réseau urbain de stations (sud-ouest, sud, périphérie rurale).</li>
     <li>Calibration locale d'IMERG et CHIRPS sur Bogotá et la Sabana.</li>
@@ -2058,13 +2382,13 @@ ndvi = s2.map(<span class="k">lambda</span> img: img.normalizedDifference([<span
 </section>
 
 <section id="fr-conclusion">
-  <h2>11. Conclusion</h2>
+  <h2>12. Conclusion</h2>
   <p>Bogotá fait face à un risque hydrométéorologique qui ne s'explique pas par son volume annuel de pluie, mais par la <strong>simultanéité</strong> de la pluie convective d'après-midi, des extrêmes sub-horaires, de la modulation ENSO, des micro-bassins en forte pente, de l'urbanisation imperméable, de la perte des zones humides, de l'obstruction des drainages, de l'îlot de chaleur et de l'exposition sociale. Le changement climatique agit comme amplificateur, non comme cause unique.</p>
   <p>Le Centre de Modélisation doit se construire comme un <strong>système multi-échelle</strong> intégrant stations, radar, satellite, réanalyses, scénarios climatiques et données urbaines, avec des produits différenciés par <strong>UPL, micro-bassin, fenêtre horaire et horizon temporel</strong>.</p>
 </section>
 
 <section id="fr-sources">
-  <h2>12. Sources, bibliographie et liens</h2>
+  <h2>13. Sources, bibliographie et liens</h2>
 
   <h3 class="biblio-theme">A. Portails et bases de données institutionnels — Colombie / Bogotá</h3>
   <ul class="biblio-list">
